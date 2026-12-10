@@ -1,5 +1,5 @@
 --- Headless test for `flummux.navigator`. Run from the repository root:
----   nvim --clean -l contrib/nvim/tests/navigator_test.lua
+---   nvim --clean -l tests/navigator_test.lua
 --- Needs Neovim 0.10 or later. Runs the module against fake `flummux`
 --- executables on a `$PATH` of the test's own.
 

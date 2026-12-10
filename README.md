@@ -1,4 +1,4 @@
-# flummux.nvim navigation
+# flummux-navigator
 
 Move between Neovim splits and flummux panes with `<C-h/j/k/l>` and `<C-\>`,
 the way vim-tmux-navigator does for tmux. At the edge of Neovim the plugin runs
@@ -15,7 +15,7 @@ Replace the `christoomey/vim-tmux-navigator` entry with:
 ```lua
 return {
   {
-    dir = "~/path/to/flummux/contrib/nvim",
+    dir = "~/path/to/flummux-navigator",
     name = "flummux-navigator",
     cmd = {
       "FlummuxNavigateLeft",
@@ -53,7 +53,7 @@ for example `bin = vim.env.CARGO_TARGET_DIR .. "/release/flummux"`.
 ## flummux side
 
 flummux has to send the keys to Neovim when it is the foreground program. See
-"Moving between Vim splits and panes" in `docs/config-guide.md`.
+"Moving between Vim splits and panes" in flummux's `docs/config-guide.md`.
 
 ## Tests
 
@@ -61,5 +61,10 @@ The test needs only Neovim 0.10 or later and is run by hand (CI does not run
 it), from the repository root:
 
 ```sh
-nvim --clean -l contrib/nvim/tests/navigator_test.lua
+nvim --clean -l tests/navigator_test.lua
 ```
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option, as flummux is.
